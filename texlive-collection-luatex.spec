@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	LuaTeX packages
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/collection-luatex
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/collection-luatex.r%{tl_revision}.tar.xz
 BuildArch:	noarch
